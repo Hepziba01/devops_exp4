@@ -4,6 +4,9 @@
 New-Item -ItemType Directory -Force -Path "$HOME\jenkins-static-site" | Out-Null
 Set-Location "$HOME\jenkins-static-site"
 
+
+mkdir ~/jenkins-static-site && cd ~/jenkins-static-site
+
 # Create docker-compose.yml
 @"
 version: '3.8'
